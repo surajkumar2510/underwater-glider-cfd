@@ -10,8 +10,6 @@ A propeller-free glider: a bellows buoyancy engine makes it sink and rise, and t
 
 Slender hull with a rounded nose and tapered tail; swept wings near mid-body for stable dive and climb. This shape is used for all the CFD below.
 
-<img src="Glider_full.png" alt="Glider internal layout" width="100%">
-
 Pressure hull with a bellows-type buoyancy engine driven by a linear actuator, O-ring sealed end plates, an internal tray for battery and electronics, and an external sea-water battery.
 
 ## CFD (ANSYS Fluent)
